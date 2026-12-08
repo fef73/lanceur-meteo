@@ -12,9 +12,9 @@ Une seule adresse à retenir : le lanceur ouvre les cinq autres outils d'un simp
 | --- | --- | --- |
 | **Lanceur météo** | « Par où je commence ? » | [comparateur-meteo.fr](https://comparateur-meteo.fr/) |
 | **Prévisions Météo famille** | « Qui a le plus chaud, chez nous, aujourd'hui ? » | [meteo-famille](https://fef73.github.io/meteo-famille/) |
-| **Prévisions Météo villes** | « Fera-t-il plus chaud à Lyon ou en station cette semaine ? » | [comparateur-temperatures](https://fef73.github.io/comparateur-temperatures/) |
-| **Historique Météo ville** | « Quel temps faisait-il le jour de mon mariage, ou l'été 1976 ? » | [evolution-temperatures](https://fef73.github.io/evolution-temperatures/) |
-| **Historique Météo neige** | « Combien de neige est tombée, et combien en reste-t-il ? » | [meteo-neige](https://fef73.github.io/meteo-neige/) |
+| **Prévisions Météo villes** | « Fera-t-il plus chaud à Lyon ou en station cette semaine ? » | [comparateur-temperatures](https://comparateur-meteo.fr/comparateur-temperatures/) |
+| **Historique Météo ville** | « Quel temps faisait-il le jour de mon mariage, ou l'été 1976 ? » | [evolution-temperatures](https://comparateur-meteo.fr/evolution-temperatures/) |
+| **Historique Météo neige** | « Combien de neige est tombée, et combien en reste-t-il ? » | [meteo-neige](https://comparateur-meteo.fr/meteo-neige/) |
 | **Météo astrale famille** | « Qui a le ciel le plus clément aujourd'hui ? » | [meteo-astro](https://fef73.github.io/meteo-astro/) |
 
 ## Les six sites
@@ -50,7 +50,7 @@ Le même principe que la météo famille, pour n'importe quelles villes du monde
 - Qualité de l'air, pollens et extrêmes sur un an pour chaque ville.
 - Un lien à partager qui garde votre sélection.
 
-👉 [fef73.github.io/comparateur-temperatures](https://fef73.github.io/comparateur-temperatures/)
+👉 [comparateur-meteo.fr/comparateur-temperatures](https://comparateur-meteo.fr/comparateur-temperatures/)
 
 ### 🕰️ Historique Météo ville — remonter le temps
 
@@ -61,7 +61,7 @@ Les températures réellement mesurées dans n'importe quelle ville, jour après
 - Pression atmosphérique et qualité de l'air sur le même graphique.
 - Les jours déjà consultés restent sur le téléphone : affichage instantané et consultation hors connexion.
 
-👉 [fef73.github.io/evolution-temperatures](https://fef73.github.io/evolution-temperatures/)
+👉 [comparateur-meteo.fr/evolution-temperatures](https://comparateur-meteo.fr/evolution-temperatures/)
 
 ### ❄️ Historique Météo neige — pour les montagnards
 
@@ -72,7 +72,7 @@ Les chutes de neige jour par jour, et surtout **ce qu'il en reste au sol** aprè
 - Bulletin de la période : cumul, plus forte chute, jours de gel, pluie qui a pu lessiver le manteau.
 - Archives depuis 1940.
 
-👉 [fef73.github.io/meteo-neige](https://fef73.github.io/meteo-neige/)
+👉 [comparateur-meteo.fr/meteo-neige](https://comparateur-meteo.fr/meteo-neige/)
 
 ### ✨ Météo astrale famille — qui a le ciel le plus clément ?
 

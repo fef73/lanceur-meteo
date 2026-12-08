@@ -1,6 +1,8 @@
 
 // Service worker minimal : réseau d'abord, copie locale si hors connexion.
-const CACHE = "lanceur-meteo-v3";
+const CACHE = "lanceur-meteo-v4";
+// Les sous-sites (/comparateur-temperatures/, …) ont leur propre service worker et leur propre cache.
+const SOUS_SITES = ["/comparateur-temperatures/", "/evolution-temperatures/", "/meteo-neige/", "/evolution-neige/"];
 const FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -10,14 +12,16 @@ self.addEventListener("install", e => {
 self.addEventListener("activate", e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k.startsWith("lanceur-meteo-") && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
 
 self.addEventListener("fetch", e => {
   const req = e.request;
-  if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
+  const url = new URL(req.url);
+  if (req.method !== "GET" || url.origin !== self.location.origin) return;
+  if (SOUS_SITES.some(p => url.pathname.startsWith(p))) return;
   e.respondWith(
     fetch(req)
       .then(res => {
