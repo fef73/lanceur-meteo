@@ -1,8 +1,8 @@
 
 // Service worker minimal : réseau d'abord, copie locale si hors connexion.
-const CACHE = "lanceur-meteo-v4";
+const CACHE = "lanceur-meteo-v5";
 // Les sous-sites (/comparateur-temperatures/, …) ont leur propre service worker et leur propre cache.
-const SOUS_SITES = ["/comparateur-temperatures/", "/evolution-temperatures/", "/meteo-neige/", "/evolution-neige/"];
+const SOUS_SITES = ["/comparateur-temperatures/", "/evolution-temperatures/", "/meteo-neige/", "/evolution-neige/", "/meteo-astro/"];
 const FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
