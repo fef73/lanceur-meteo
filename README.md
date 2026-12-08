@@ -11,9 +11,9 @@ Présentation des six sites, avec des textes prêts à partager : [comparateur-m
 | Carte | Site | Rôle |
 |---|---|---|
 | Prévisions Météo famille | [meteo-famille](https://fef73.github.io/meteo-famille/) | Aujourd'hui → 7 jours, là où vit chaque membre de la famille |
-| Prévisions Météo villes | [comparateur-temperatures](https://fef73.github.io/comparateur-temperatures/) | Comparateur de températures entre villes, même en altitude |
-| Historique Météo ville | [evolution-temperatures](https://fef73.github.io/evolution-temperatures/) | Évolution des températures d'une ville depuis 1940 |
-| Historique Météo neige | [meteo-neige](https://fef73.github.io/meteo-neige/) | Chutes de neige et neige restante au sol |
+| Prévisions Météo villes | [comparateur-temperatures](https://comparateur-meteo.fr/comparateur-temperatures/) | Comparateur de températures entre villes, même en altitude |
+| Historique Météo ville | [evolution-temperatures](https://comparateur-meteo.fr/evolution-temperatures/) | Évolution des températures d'une ville depuis 1940 |
+| Historique Météo neige | [meteo-neige](https://comparateur-meteo.fr/meteo-neige/) | Chutes de neige et neige restante au sol |
 | Météo astrale famille | [meteo-astro](https://fef73.github.io/meteo-astro/) | Horoscope du jour et thème natal, d'après la date, l'heure et le lieu de naissance |
 | Fiche climat intercommunalités | [COMCOM-PDF](https://fef73.github.io/COMCOM-PDF/) | Toutes les communes d'une intercommunalité sur une page A4 / PDF : températures, pluie, neige, gel, horizon neige, qualité de l'air |
 
