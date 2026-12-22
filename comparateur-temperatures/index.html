@@ -226,6 +226,7 @@
     font-size:26px; line-height:1; margin-bottom:8px;
   }
   .card-temp .unit{font-size:13px; color:var(--text-lo); font-weight:400;}
+  .card-temp .gmt{display:block; margin-top:5px; font-size:12px; white-space:nowrap;}
   .card-temp-row{display:flex; align-items:center; gap:10px;}
   .card-icon{font-size:30px; line-height:1;}
   .card-humidity{
@@ -1050,7 +1051,7 @@ function unitSuffix(){
 }
 
 // Horodatage de la génération de ce fichier — mis à jour manuellement à chaque nouvelle version.
-const GENERATION_TIMESTAMP = "25/09/2026 11:45";
+const GENERATION_TIMESTAMP = "22/12/2026 11:00";
 
 function t(key, ...args){
   const dict = TRANSLATIONS[lang] || TRANSLATIONS.fr;
@@ -2077,6 +2078,18 @@ function formatLocalTime(offsetSeconds){
   return hh + ":" + mm;
 }
 
+// Décalage horaire de la ville par rapport à GMT : "GMT+1", "GMT-5", "GMT+5:30"
+function gmtLabel(offsetSeconds){
+  if(typeof offsetSeconds !== "number") return "";
+  const min = Math.round(Math.abs(offsetSeconds) / 60);
+  const m = min % 60;
+  return "GMT" + (offsetSeconds < 0 ? "-" : "+") + Math.floor(min / 60) + (m ? ":" + String(m).padStart(2, "0") : "");
+}
+function gmtSuffix(offsetSeconds){
+  const g = gmtLabel(offsetSeconds);
+  return g ? `<span class="gmt">${g}</span>` : "";
+}
+
 function localHourFor(offsetSeconds){
   if(offsetSeconds == null) return new Date().getHours();
   const d = new Date(Date.now() + offsetSeconds * 1000);
@@ -2355,10 +2368,10 @@ function buildCards(results){
           <div class="card-temp-row">
             <span class="card-icon" id="icon-${r.city.id}">${icon}</span>
             <div class="card-temp"><span id="temp-${r.city.id}">${currentTemp.toFixed(1)}</span><span class="unit">${
-              viewDay === "today" ? (lang === "en" ? `${unitSuffix()} now` : `${unitSuffix()} actuellement`)
+              viewDay === "today" ? (lang === "en" ? `${unitSuffix()} now${gmtSuffix(r.utcOffsetSeconds)}` : `${unitSuffix()} actuellement${gmtSuffix(r.utcOffsetSeconds)}`)
               : viewDay === "tomorrow" ? (lang === "en" ? `${unitSuffix()} tomorrow at noon` : `${unitSuffix()} demain à midi`)
               : viewDay === "afterTomorrow" ? (lang === "en" ? `${unitSuffix()} day after tomorrow at noon` : `${unitSuffix()} après-demain à midi`)
-              : (lang === "en" ? `${unitSuffix()} now` : `${unitSuffix()} actuellement`)
+              : (lang === "en" ? `${unitSuffix()} now${gmtSuffix(r.utcOffsetSeconds)}` : `${unitSuffix()} actuellement${gmtSuffix(r.utcOffsetSeconds)}`)
             }</span></div>
           </div>
           <button type="button" class="card-toggle" onclick="toggleCard('${cardKey(r.city)}')"></button>
